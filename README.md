@@ -1,6 +1,6 @@
 # Telegram → Bale Bot
 
-ربات سبک برای انتقال خودکار **پست‌های جدید** کانال تلگرام `@basunews` به کانال بله `@basu_news` روی VPS لینوکسی؛ بدون دیتابیس.
+ربات سبک برای انتقال خودکار **پست‌های جدید** کانال تلگرام `@source_channel` به کانال بله `@destination_channel` روی VPS لینوکسی؛ بدون دیتابیس.
 
 ## قابلیت‌ها
 
@@ -39,10 +39,10 @@ sudo systemctl status telegram-bale
 
 ```json
 {
-  "telegram_channel": "@basunews",
-  "bale_channel": "@basu_news",
+  "telegram_channel": "@source_channel",
+  "bale_channel": "@destination_channel",
   "remove_phrases": ["@oldchannel", "عبارت تبلیغاتی"],
-  "footer": "@basu_news"
+  "footer": "@destination_channel"
 }
 ```
 
