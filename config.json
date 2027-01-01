@@ -1,6 +1,0 @@
-{
-  "telegram_channel": "@source_channel",
-  "bale_channel": "@destination_channel",
-  "remove_phrases": [],
-  "footer": ""
-}
