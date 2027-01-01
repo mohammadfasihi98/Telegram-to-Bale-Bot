@@ -1,0 +1,22 @@
+[Unit]
+Description=Telegram channel to Bale channel relay
+Wants=network-online.target
+After=network-online.target
+
+[Service]
+Type=simple
+User=relaybot
+Group=relaybot
+WorkingDirectory=/opt/telegram-bale
+EnvironmentFile=/etc/telegram-bale/relay.env
+ExecStart=/opt/telegram-bale/.venv/bin/python /opt/telegram-bale/bot.py
+StateDirectory=telegram-bale
+Restart=always
+RestartSec=8
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+ProtectHome=true
+
+[Install]
+WantedBy=multi-user.target
