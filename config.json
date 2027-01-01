@@ -1,6 +1,6 @@
 {
-  "telegram_channel": "@basunews",
-  "bale_channel": "@basu_news",
+  "telegram_channel": "@source_channel",
+  "bale_channel": "@destination_channel",
   "remove_phrases": [],
   "footer": ""
 }
