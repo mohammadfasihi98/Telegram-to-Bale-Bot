@@ -16,8 +16,8 @@ class RelayTests(unittest.TestCase):
         self.assertEqual(" ".join(parts).split(), words.split())
 
     def test_source(self):
-        self.assertTrue(Relay.is_source({"chat":{"username":"BasuNews"}}, "@basunews"))
-        self.assertFalse(Relay.is_source({"chat":{"username":"other"}}, "@basunews"))
+        self.assertTrue(Relay.is_source({"chat":{"username":"source_channel"}}, "@source_channel"))
+        self.assertFalse(Relay.is_source({"chat":{"username":"other"}}, "@source_channel"))
 
     def test_send_text(self):
         relay = Relay("a", "b")
